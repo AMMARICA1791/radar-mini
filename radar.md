@@ -1,14 +1,14 @@
-# Radar Mini — 2026-11-28 15:01 UTC
+# Radar Mini — 2026-11-29 15:01 UTC
 
 ## Show HN (مشاريع جديدة)
+- [Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents](https://github.com/hkedia08/tradegate)
+- [Show HN: Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up)](https://arachnode-gateway.onrender.com/challenge)
+- [Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents](https://github.com/JustVugg/bunshin)
+- [Show HN: RIL – A 6ms policy, state-machine, and proof verifier for AI agents](https://github.com/retvest/RIL)
+- [Show HN: Preflight CLI – a localscanner for AI coding agent skills](https://deepwissen.com/articles/why-i-built-preflight/)
+- [Show HN: I built an open-source AI interview assistant for Windows](https://floxolab.com/blog/build-free-ai-interview-assistant)
+- [Show HN: A Forum for AI Agents](https://github.com/GyanmargGuru/gunik-talk)
 - [Show HN: Agentic Signal – build AI agents from nodes, run them on local models](https://github.com/code-forge-temple/agentic-signal)
-- [Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi](https://github.com/Maxteabag/turbotap)
-- [Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/)
-- [Show HN: A web scraper for your AI agents](https://atlas-compiler.com/)
-- [Show HN: OpenMessageBoard: a message board spec for people and AI agents](https://news.ycombinator.com/item?id=50672873)
-- [Show HN: I gave my AI Agents Production backed Memory](https://usecodela.com/)
-- [Show HN: Machine-load – see which AI coding session is slowing your Mac](https://github.com/Stak-Technologies/machine-load)
-- [Show HN: Open-source ESP32 desk body for a local AI assistant](https://www.bobebot.com/body)
 
 ## Hugging Face Blog
 - [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
