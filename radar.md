@@ -1,11 +1,11 @@
-# Radar Mini — 2026-12-02 01:10 UTC
+# Radar Mini — 2026-12-03 06:13 UTC
 
 ## Show HN (مشاريع جديدة)
 
-فشل الجلب: <urlopen error timed out>
+فشل الجلب: The read operation timed out
 
 ## Hugging Face Blog
-- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2)
+- [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2)
 - [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 - [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
 - [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)
@@ -15,17 +15,17 @@
 - [BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](https://huggingface.co/blog/qvac/botpsy)
 
 ## GitHub Changelog
+- [Per-model token breakdown in the AI usage REST API](https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/)
+- [Billing usage report API limited to the past 24 months](https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/)
 - [Targeted organization model rules are closing down](https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/)
 - [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/)
 - [Automation and more in GitHub Copilot for JetBrains](https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/)
-- [Copilot code review billing will default to the organization](https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/)
 
 ## GitHub Blog
 - [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
 - [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
 - [The best things in open source are built together](https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/)
 - [Building the Agent Host Protocol for sessions that continue across devices](https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)
-- [Build once, run on any agent: A practical guide to agent skills](https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/)
 
 ## Ars Technica
 - [Amazon takes another shot at productivity software, this time with AI agents](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
