@@ -1,25 +1,25 @@
-# Radar Mini — 2026-12-03 06:13 UTC
+# Radar Mini — 2026-12-04 14:19 UTC
 
 ## Show HN (مشاريع جديدة)
 
-فشل الجلب: The read operation timed out
+فشل الجلب: HTTP Error 502: Bad Gateway
 
 ## Hugging Face Blog
-- [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2)
+- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
 - [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+- [Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub)
 - [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
 - [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)
 - [Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost](https://huggingface.co/blog/harness-adapters-at-scale)
 - [Rumble-2-Flash: an open 0.5B speech model for 40+ languages](https://huggingface.co/blog/rumble-2-flash)
 - [LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B](https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite)
-- [BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](https://huggingface.co/blog/qvac/botpsy)
 
 ## GitHub Changelog
+- [GitHub Copilot server-to-server authentication is now generally available](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/)
+- [Copilot code review: Dependency vulnerability and license compliance scans](https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/)
+- [Connect Azure DevOps, Trello, Cypress, and more to Copilot](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/)
 - [Per-model token breakdown in the AI usage REST API](https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/)
 - [Billing usage report API limited to the past 24 months](https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/)
-- [Targeted organization model rules are closing down](https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/)
-- [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/)
-- [Automation and more in GitHub Copilot for JetBrains](https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/)
 
 ## GitHub Blog
 - [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
