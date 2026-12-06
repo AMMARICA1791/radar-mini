@@ -1,4 +1,4 @@
-# Radar Mini — 2026-12-05 15:11 UTC
+# Radar Mini — 2026-12-06 15:14 UTC
 
 ## Show HN (مشاريع جديدة)
 
