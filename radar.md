@@ -1,8 +1,14 @@
-# Radar Mini — 2026-12-06 15:14 UTC
+# Radar Mini — 2026-12-07 18:25 UTC
 
 ## Show HN (مشاريع جديدة)
-
-فشل الجلب: HTTP Error 502: Bad Gateway
+- [Show HN: Magpie, an open-source trace database for AI agents in Rust](https://github.com/magpiedb/magpie)
+- [Show HN: Multiplayer AI: Agents that sits in channels and get operated by team](https://theoma.ai)
+- [Show HN: RailSpec – Executable intent.yaml specs and guardrails for AI agents](https://github.com/loopgain-ai/railspec)
+- [Show HN: RudderWP – AI agents in wp-admin with Remote MCP and write approvals](https://rudderwp.com/)
+- [Show HN: Readyrepo – Check if your repo is ready for AI coding agents](https://github.com/ccalabro/readyrepo)
+- [Show HN: QA Superteam – Open-source QA skills for AI coding agents](https://github.com/Yazeedx0/qa-superteam)
+- [Show HN: CO2 – Incremental computation for AI agents](https://github.com/Bhanuj-AI/context-coherence)
+- [Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see](https://github.com/ixchio/nakedeye)
 
 ## Hugging Face Blog
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
@@ -21,6 +27,7 @@
 - [Copilot code review: Dependency vulnerability and license compliance scans](https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/)
 
 ## GitHub Blog
+- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 - [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
 - [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
 - [The best things in open source are built together](https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/)
