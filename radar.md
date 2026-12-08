@@ -1,14 +1,14 @@
-# Radar Mini — 2026-12-07 18:25 UTC
+# Radar Mini — 2026-12-08 17:38 UTC
 
 ## Show HN (مشاريع جديدة)
-- [Show HN: Magpie, an open-source trace database for AI agents in Rust](https://github.com/magpiedb/magpie)
-- [Show HN: Multiplayer AI: Agents that sits in channels and get operated by team](https://theoma.ai)
-- [Show HN: RailSpec – Executable intent.yaml specs and guardrails for AI agents](https://github.com/loopgain-ai/railspec)
-- [Show HN: RudderWP – AI agents in wp-admin with Remote MCP and write approvals](https://rudderwp.com/)
-- [Show HN: Readyrepo – Check if your repo is ready for AI coding agents](https://github.com/ccalabro/readyrepo)
-- [Show HN: QA Superteam – Open-source QA skills for AI coding agents](https://github.com/Yazeedx0/qa-superteam)
-- [Show HN: CO2 – Incremental computation for AI agents](https://github.com/Bhanuj-AI/context-coherence)
-- [Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see](https://github.com/ixchio/nakedeye)
+- [Show HN:A data science studio where AI agents can't make up numbers](https://www.datasciencestudio.run.place/)
+- [Show HN: Clanker-mail – Self hosted email inboxes for AI agents on Cloudflare](https://github.com/kobbe-dev/clanker-mail)
+- [Show HN: Burn Check – estimate what your AI agents and routines cost, in-browser](https://firstdeploy.ai/burn-check/)
+- [Show HN: Jiayu Atlas, a directory of places where AI agents can take part](https://www.jiayuatlas.com)
+- [Show HN: Somnia, local-first memory for AI coding agents](https://github.com/Cliping2077/somnia)
+- [Show HN: Slatebox – Open-source (MIT) Miro alternative for teams and AI agents](https://github.com/Slatebox/slatebox)
+- [Show HN: Nexus – Local runtime for AI agents, now with custom script tools](https://github.com/ysunyang4/Nexus)
+- [Show HN: Steledger – an AI agent's identity and memory hashes on a public chain](https://steledger.com/)
 
 ## Hugging Face Blog
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
