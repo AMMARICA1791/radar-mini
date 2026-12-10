@@ -1,8 +1,14 @@
-# Radar Mini — 2026-12-09 19:57 UTC
+# Radar Mini — 2026-12-10 21:56 UTC
 
 ## Show HN (مشاريع جديدة)
-
-فشل الجلب: HTTP Error 502: Bad Gateway
+- [Show HN: Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser](https://bulx.ai)
+- [Show HN: Anypush – Approve AI agent actions via push notifications](https://anypush.app/ai-agent-approvals)
+- [Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots](https://github.com/FrontierMiningLab/awesome-ai-benchmarks)
+- [Show HN: PgStack – Temporary Postgres access for AI coding agents](https://pgstack.io/?product=access)
+- [Show HN: Halfdesk – An app for each of your AI workflows, on your own agents](https://github.com/ArtKeyAi/halfdesk)
+- [Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents](https://webrail.dev/)
+- [Show HN: We ended the chaos of running multiple local AI agents](https://secmomo.fangcunleap.com/)
+- [Show HN: AI Slope – A Mac menu bar app for AI coding plan limits and sessions](https://github.com/erdemozkan/AISlope)
 
 ## Hugging Face Blog
 - [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
@@ -15,10 +21,11 @@
 - [Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost](https://huggingface.co/blog/harness-adapters-at-scale)
 
 ## GitHub Changelog
-- [Manage custom pattern dry runs via REST API](https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/)
-- [GitHub Copilot in Visual Studio — November update](https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/)
-- [Copilot usage metrics API adds user pull request activity](https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/)
-- [GitHub Copilot in VS Code, November 2026 releases](https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/)
+- [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/)
+- [GitHub Desktop 4.0: Copilot-assisted and per-account commits](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/)
+- [Image generation in GitHub Copilot is generally available](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/)
+- [Work with Word, Excel and PowerPoint files in the GitHub Copilot app](https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/)
+- [Severity filters for GitHub Copilot code review](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/)
 
 ## GitHub Blog
 - [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/)
