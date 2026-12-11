@@ -1,14 +1,14 @@
-# Radar Mini — 2026-12-10 21:56 UTC
+# Radar Mini — 2026-12-11 22:51 UTC
 
 ## Show HN (مشاريع جديدة)
+- [Show HN: Epicenter – Agent skills that stop AI from building everything](https://github.com/kakiadev/epicenter)
+- [Show HN: Pandra – Declarative, portable, and reproducible AI agents](https://github.com/pandra-io/pandra/)
+- [Show HN: Memvault – one-file encrypted backups for AI agent memory](https://github.com/wuru960429-art/memvault)
+- [Show HN: Suvereo, a self-hosted framework for AI agents built on Django](https://github.com/upsidelab/suvereo)
+- [Show HN: Irtex – Offline web log triage for AI-agent attacks and NemesIIS](https://github.com/xqtrai/irtex)
 - [Show HN: Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser](https://bulx.ai)
 - [Show HN: Anypush – Approve AI agent actions via push notifications](https://anypush.app/ai-agent-approvals)
-- [Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots](https://github.com/FrontierMiningLab/awesome-ai-benchmarks)
 - [Show HN: PgStack – Temporary Postgres access for AI coding agents](https://pgstack.io/?product=access)
-- [Show HN: Halfdesk – An app for each of your AI workflows, on your own agents](https://github.com/ArtKeyAi/halfdesk)
-- [Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents](https://webrail.dev/)
-- [Show HN: We ended the chaos of running multiple local AI agents](https://secmomo.fangcunleap.com/)
-- [Show HN: AI Slope – A Mac menu bar app for AI coding plan limits and sessions](https://github.com/erdemozkan/AISlope)
 
 ## Hugging Face Blog
 - [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
@@ -28,6 +28,7 @@
 - [Severity filters for GitHub Copilot code review](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/)
 
 ## GitHub Blog
+- [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
 - [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/)
 - [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/)
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
