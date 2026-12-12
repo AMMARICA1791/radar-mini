@@ -1,14 +1,11 @@
-# Radar Mini — 2026-12-11 22:51 UTC
+# Radar Mini — 2026-12-12 21:32 UTC
 
 ## Show HN (مشاريع جديدة)
+- [Show HN: I left AI agents running for 15 days to build a video codec](https://cribbinsb.github.io/nanocodec/)
+- [Show HN: Agent Instincts – judgment reflexes for AI coding agents](https://github.com/Nom-nom-hub/agent-instincts)
+- [Show HN: Agent-hardware – Virtual peripherals for AI agents](https://github.com/gkurt/agent-hardware)
 - [Show HN: Epicenter – Agent skills that stop AI from building everything](https://github.com/kakiadev/epicenter)
 - [Show HN: Pandra – Declarative, portable, and reproducible AI agents](https://github.com/pandra-io/pandra/)
-- [Show HN: Memvault – one-file encrypted backups for AI agent memory](https://github.com/wuru960429-art/memvault)
-- [Show HN: Suvereo, a self-hosted framework for AI agents built on Django](https://github.com/upsidelab/suvereo)
-- [Show HN: Irtex – Offline web log triage for AI-agent attacks and NemesIIS](https://github.com/xqtrai/irtex)
-- [Show HN: Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser](https://bulx.ai)
-- [Show HN: Anypush – Approve AI agent actions via push notifications](https://anypush.app/ai-agent-approvals)
-- [Show HN: PgStack – Temporary Postgres access for AI coding agents](https://pgstack.io/?product=access)
 
 ## Hugging Face Blog
 - [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
@@ -21,11 +18,13 @@
 - [Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost](https://huggingface.co/blog/harness-adapters-at-scale)
 
 ## GitHub Changelog
+- [Decision models in GitHub Copilot](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)
+- [GPT-6.3 Astra in GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)
+- [Improvements to GitHub Copilot usage reporting](https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/)
 - [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/)
 - [GitHub Desktop 4.0: Copilot-assisted and per-account commits](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/)
 - [Image generation in GitHub Copilot is generally available](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/)
 - [Work with Word, Excel and PowerPoint files in the GitHub Copilot app](https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/)
-- [Severity filters for GitHub Copilot code review](https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/)
 
 ## GitHub Blog
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
