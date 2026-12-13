@@ -1,11 +1,14 @@
-# Radar Mini — 2026-12-12 21:32 UTC
+# Radar Mini — 2026-12-13 20:53 UTC
 
 ## Show HN (مشاريع جديدة)
-- [Show HN: I left AI agents running for 15 days to build a video codec](https://cribbinsb.github.io/nanocodec/)
-- [Show HN: Agent Instincts – judgment reflexes for AI coding agents](https://github.com/Nom-nom-hub/agent-instincts)
-- [Show HN: Agent-hardware – Virtual peripherals for AI agents](https://github.com/gkurt/agent-hardware)
-- [Show HN: Epicenter – Agent skills that stop AI from building everything](https://github.com/kakiadev/epicenter)
-- [Show HN: Pandra – Declarative, portable, and reproducible AI agents](https://github.com/pandra-io/pandra/)
+- [Show HN: Autonomous AI Artist with GPT Astra 6.3](https://suave-art.com/live)
+- [Show HN: Provost – Open-source IT service desk built for AI agents](https://github.com/vizentro-labs/provost)
+- [Show HN: Open-source CAD for AI agents, generates assembly instruction videos](https://workpiece.dev/blog/three-machines-in-an-evening)
+- [Show HN: Execlock – a lockfile for the files AI coding agents run automatically](https://github.com/gkganesh12/execlock)
+- [Show HN: I built a fake $10M bank and asked AI agents to rob it](https://play.agentflit.com/)
+- [Show HN: I let an AI agent submit site to startup directories](https://atkachenko.com/tools/directories)
+- [Show HN: I turned 142 pages of AI vendors' prompting docs into per-model rules](https://thepromptbuilder.ai/try)
+- [Show HN: AI Council – Code graph and file-anchored knowledge for coding agents](https://github.com/ai-council-io/ai-council)
 
 ## Hugging Face Blog
 - [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
