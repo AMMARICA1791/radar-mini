@@ -1,12 +1,18 @@
-# Radar Mini — 2026-12-15 00:30 UTC
+# Radar Mini — 2026-12-16 01:53 UTC
 
 ## Show HN (مشاريع جديدة)
-
-فشل الجلب: <urlopen error timed out>
+- [Show HN: Voxima- offline proximity voice chat, with AI agents (iOS)](https://apps.apple.com/us/app/voxima/id6831063666)
+- [Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI](https://github.com/hubnx/video)
+- [Show HN: Still Human? A one-minute game about judging what AI agents ship](https://lazybuild.xyz/human)
+- [Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches](https://github.com/rajrajak99/kavach-ai)
+- [Show HN: Callback – Audio-level chaos testing for voice AI agents](https://github.com/imshivamb/callback)
+- [Show HN: Minimo – htop for AI coding agents (context, cost and burn rate)](https://github.com/codebyNJ/minimo)
+- [Show HN: Swfactory – papers, releases and threads on AI coding agents](https://swfactory.org/)
+- [Show HN: Postmote – Email inboxes that AI agents create and read on their own](https://postmote.com/)
 
 ## Hugging Face Blog
+- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
 - [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
-- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
 - [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 - [Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub)
 - [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
@@ -15,14 +21,15 @@
 - [Rumble-2-Flash: an open 0.5B speech model for 40+ languages](https://huggingface.co/blog/rumble-2-flash)
 
 ## GitHub Changelog
-- [Package firewall now supports Python packages](https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/)
-- [Decision models in GitHub Copilot](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)
-- [GPT-6.3 Astra in GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)
-- [Improvements to GitHub Copilot usage reporting](https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/)
-- [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/)
-- [GitHub Desktop 4.0: Copilot-assisted and per-account commits](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/)
+- [GitHub Copilot models deprecated on December 14, 2026](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)
+- [Kimi K3.1 Pro is now available in GitHub Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/)
+- [GitHub Copilot now supports computer use in cloud sessions](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/)
+- [Agent Merge in the cloud adds review fixes and easier rollout](https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/)
+- [Copilot Automations: easier sharing and new tools](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/)
+- [Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount](https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/)
 
 ## GitHub Blog
+- [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
 - [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/)
 - [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/)
