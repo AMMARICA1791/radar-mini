@@ -1,14 +1,8 @@
-# Radar Mini — 2026-12-16 01:53 UTC
+# Radar Mini — 2026-12-16 16:41 UTC
 
 ## Show HN (مشاريع جديدة)
-- [Show HN: Voxima- offline proximity voice chat, with AI agents (iOS)](https://apps.apple.com/us/app/voxima/id6831063666)
-- [Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI](https://github.com/hubnx/video)
-- [Show HN: Still Human? A one-minute game about judging what AI agents ship](https://lazybuild.xyz/human)
-- [Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches](https://github.com/rajrajak99/kavach-ai)
-- [Show HN: Callback – Audio-level chaos testing for voice AI agents](https://github.com/imshivamb/callback)
-- [Show HN: Minimo – htop for AI coding agents (context, cost and burn rate)](https://github.com/codebyNJ/minimo)
-- [Show HN: Swfactory – papers, releases and threads on AI coding agents](https://swfactory.org/)
-- [Show HN: Postmote – Email inboxes that AI agents create and read on their own](https://postmote.com/)
+
+فشل الجلب: HTTP Error 502: Bad Gateway
 
 ## Hugging Face Blog
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
@@ -21,12 +15,10 @@
 - [Rumble-2-Flash: an open 0.5B speech model for 40+ languages](https://huggingface.co/blog/rumble-2-flash)
 
 ## GitHub Changelog
+- [Download GitHub Enterprise Server licenses with the REST API](https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/)
 - [GitHub Copilot models deprecated on December 14, 2026](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)
 - [Kimi K3.1 Pro is now available in GitHub Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/)
 - [GitHub Copilot now supports computer use in cloud sessions](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/)
-- [Agent Merge in the cloud adds review fixes and easier rollout](https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/)
-- [Copilot Automations: easier sharing and new tools](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/)
-- [Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount](https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/)
 
 ## GitHub Blog
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
