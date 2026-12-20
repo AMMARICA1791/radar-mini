@@ -1,14 +1,14 @@
-# Radar Mini — 2026-12-19 11:28 UTC
+# Radar Mini — 2026-12-20 11:37 UTC
 
 ## Show HN (مشاريع جديدة)
+- [Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)](https://aimiracle.lushha21.workers.dev)
+- [Show HN: Lip-sync cartoon avatars in the browser (no AI model, no upload)](https://tools.spbasic.com/lip-sync-studio/)
+- [Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code](https://veriline.org)
+- [Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)](https://github.com/kate8382/AURA)
+- [Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets](https://github.com/manifold-security/chicane)
+- [Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents](https://narioinc.github.io/sentinel-v2/)
+- [Show HN: SansHead Support, headless support desk your AI agent runs for you](https://sanshead.com/)
 - [Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver](https://github.com/elreco/opendive)
-- [Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it](https://ctrlwhy.web.app)
-- [Show HN: Control AI agents on your Mac with iPhone](https://www.macremote.io)
-- [Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge](https://github.com/Dmytroportianka/local-ai-toolkit)
-- [Show HN: Niblings – a voice AI agent like Muse Charm, running on a $29 puck](https://bloodynora.ai/)
-- [Show HN: AI agents pick PCB parts from memory, so I measured which ones](https://socketindex.com/)
-- [Show HN: Theta Organism – registry and Ed25519 signed messaging for AI agents](https://github.com/mmmcreativemarketingsolutions-hue/theta-organism)
-- [Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)](https://github.com/mmajoris/firma)
 
 ## Hugging Face Blog
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
