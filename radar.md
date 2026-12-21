@@ -1,14 +1,8 @@
-# Radar Mini — 2026-12-20 11:37 UTC
+# Radar Mini — 2026-12-21 14:13 UTC
 
 ## Show HN (مشاريع جديدة)
-- [Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)](https://aimiracle.lushha21.workers.dev)
-- [Show HN: Lip-sync cartoon avatars in the browser (no AI model, no upload)](https://tools.spbasic.com/lip-sync-studio/)
-- [Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code](https://veriline.org)
-- [Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)](https://github.com/kate8382/AURA)
-- [Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets](https://github.com/manifold-security/chicane)
-- [Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents](https://narioinc.github.io/sentinel-v2/)
-- [Show HN: SansHead Support, headless support desk your AI agent runs for you](https://sanshead.com/)
-- [Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver](https://github.com/elreco/opendive)
+
+فشل الجلب: HTTP Error 502: Bad Gateway
 
 ## Hugging Face Blog
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
@@ -27,7 +21,6 @@
 - [Corrected VS Code agent counts in Copilot usage metrics](https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/)
 - [GitHub Copilot app versions now available in the usage metrics API](https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/)
 - [List GitHub Code Quality findings with the GitHub MCP server](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/)
-- [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)
 
 ## GitHub Blog
 - [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/)
