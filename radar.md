@@ -1,8 +1,14 @@
-# Radar Mini — 2026-12-23 13:05 UTC
+# Radar Mini — 2026-12-24 13:13 UTC
 
 ## Show HN (مشاريع جديدة)
-
-فشل الجلب: The read operation timed out
+- [Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams](https://opennoe.com/)
+- [Show HN: AI and LLM Without GPU Is Here (Truth is- LLM is Linear Regression)](https://huggingface.co/Kratim-Budhimata/LLM_is_LinearRegression)
+- [Show HN: AI agents paid wrong invoices, then told us the prices matched](https://github.com/duelpointai/duelpoint-bench)
+- [Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog](https://github.com/Dayyoung/snshero-ep3/)
+- [Show HN: AI Content Studio – open-source, looking for partners/developers](https://github.com/naqashafzal/AI-Content-Studio)
+- [Show HN: 3D chart of AI model cost vs. task-time vs. intelligence](https://ai-model-frontier.pages.dev/)
+- [Show HN: Sumo – A private Chromium browser built for you and your AI agents](https://github.com/amplifiedarchitect/SumoBrowser)
+- [Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents](https://tillpad.dev/)
 
 ## Hugging Face Blog
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
@@ -18,7 +24,6 @@
 - [Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)
 - [GPT-Ada is now in private preview for GitHub Copilot](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/)
 - [GitHub Copilot models deprecated on December 18, 2026](https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/)
-- [Gemini Helium in GitHub Copilot](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/)
 
 ## GitHub Blog
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
