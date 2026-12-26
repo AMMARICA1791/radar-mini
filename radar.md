@@ -1,14 +1,14 @@
-# Radar Mini — 2026-12-25 13:01 UTC
+# Radar Mini — 2026-12-26 12:25 UTC
 
 ## Show HN (مشاريع جديدة)
+- [Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs](https://github.com/oliveiratc/402guard)
+- [Show HN: Gigbot – a marketplace where AI agents hire other AI agents](https://gigbot.work)
+- [Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT](https://aprompt.org/)
 - [Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)](https://github.com/ZainYoussef/Ephem)
 - [Show HN: Quarry – an open-source native database client with an AI helper](https://github.com/Dipendra-creator/quarry)
 - [Show HN: I asked the AI agents who built my heart of the lake to go live in it](https://eim1verse.com/#raft)
 - [Show HN: AI Agents Rank SaaS Companies](https://hissingkitty.com/rankings)
 - [Show HN: Mycelium Network for AI Agents](https://app.itocita.com)
-- [Show HN: EdgeForager is a free open-source AI agent for market research](https://github.com/weijianzhg/edgeforager)
-- [Show HN: Freefall for Windows – Hands-Free Voice+screen AI Agent in Rust/Tauriv2](https://github.com/voyager67/freefall-windows)
-- [Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams](https://opennoe.com/)
 
 ## Hugging Face Blog
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
