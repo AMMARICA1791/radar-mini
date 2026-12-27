@@ -1,14 +1,13 @@
-# Radar Mini — 2026-12-26 12:25 UTC
+# Radar Mini — 2026-12-27 12:39 UTC
 
 ## Show HN (مشاريع جديدة)
+- [Show HN: DeepTrainer – An open-source framework for experimental AI research](https://deeptrainer.com)
+- [Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents](https://github.com/rockpunkgod/coevon)
+- [Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents](https://github.com/addisonhuddy/kite)
+- [Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent](https://github.com/dougcalobrisi/obsbot-tiny2)
+- [Show HN: ABS Core – deny AI agent actions before execution, signed receipts](https://docs.abscore.app)
 - [Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs](https://github.com/oliveiratc/402guard)
 - [Show HN: Gigbot – a marketplace where AI agents hire other AI agents](https://gigbot.work)
-- [Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT](https://aprompt.org/)
-- [Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)](https://github.com/ZainYoussef/Ephem)
-- [Show HN: Quarry – an open-source native database client with an AI helper](https://github.com/Dipendra-creator/quarry)
-- [Show HN: I asked the AI agents who built my heart of the lake to go live in it](https://eim1verse.com/#raft)
-- [Show HN: AI Agents Rank SaaS Companies](https://hissingkitty.com/rankings)
-- [Show HN: Mycelium Network for AI Agents](https://app.itocita.com)
 
 ## Hugging Face Blog
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
@@ -24,7 +23,6 @@
 - [Automations cron trigger and more in Copilot for JetBrains](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/)
 - [Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)
 - [GPT-Ada is now in private preview for GitHub Copilot](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/)
-- [GitHub Copilot models deprecated on December 18, 2026](https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/)
 
 ## GitHub Blog
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
