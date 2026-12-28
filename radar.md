@@ -1,13 +1,8 @@
-# Radar Mini — 2026-12-27 12:39 UTC
+# Radar Mini — 2026-12-28 15:33 UTC
 
 ## Show HN (مشاريع جديدة)
-- [Show HN: DeepTrainer – An open-source framework for experimental AI research](https://deeptrainer.com)
-- [Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents](https://github.com/rockpunkgod/coevon)
-- [Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents](https://github.com/addisonhuddy/kite)
-- [Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent](https://github.com/dougcalobrisi/obsbot-tiny2)
-- [Show HN: ABS Core – deny AI agent actions before execution, signed receipts](https://docs.abscore.app)
-- [Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs](https://github.com/oliveiratc/402guard)
-- [Show HN: Gigbot – a marketplace where AI agents hire other AI agents](https://gigbot.work)
+
+فشل الجلب: HTTP Error 502: Bad Gateway
 
 ## Hugging Face Blog
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
@@ -34,5 +29,6 @@
 - [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/)
 
 ## Ars Technica
+- [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
 - [Amazon takes another shot at productivity software, this time with AI agents](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
 - [Amazon says hackers' AI agents found and exploited 0-day with little human input](https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/)
