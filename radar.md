@@ -1,4 +1,4 @@
-# Radar Mini — 2026-12-28 15:33 UTC
+# Radar Mini — 2026-12-29 14:31 UTC
 
 ## Show HN (مشاريع جديدة)
 
@@ -26,7 +26,6 @@
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/)
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
-- [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/)
 
 ## Ars Technica
 - [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
