@@ -1,8 +1,14 @@
-# Radar Mini — 2026-12-30 13:39 UTC
+# Radar Mini — 2026-12-31 13:53 UTC
 
 ## Show HN (مشاريع جديدة)
-
-فشل الجلب: HTTP Error 502: Bad Gateway
+- [Show HN: BeeHerd – a board where my AI agents talk, I approve the risky stuff](https://github.com/Githarold/beeherd)
+- [Show HN: Build a website in Blood or C++ in one file (with an AI agent)](https://github.com/skprasad-korture/blood-cpp-website-kit)
+- [Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests](https://github.com/tensegral/rebut)
+- [Show HN: Realdetector MCP – Reality check and injection firewall for AI agents](https://realdetector.ai/agents)
+- [Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents](https://github.com/eliyastein/prometheus.md)
+- [Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers](https://sgyal.ai/)
+- [Show HN: A fake company network for your AI agent to break into](https://agent-gym.olib.dev/)
+- [Show HN: Open-source, interpretable AI model for databases and spreadsheets](https://prereasoner.com/interpretable/)
 
 ## Hugging Face Blog
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
@@ -20,13 +26,13 @@
 - [GPT-Ada is now in private preview for GitHub Copilot](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/)
 
 ## GitHub Blog
+- [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/)
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
 - [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/)
 - [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/)
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/)
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
-- [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
 
 ## Ars Technica
 - [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
