@@ -1,8 +1,8 @@
-# Radar Mini — 2027-01-01 14:29 UTC
+# Radar Mini — 2027-01-02 13:00 UTC
 
 ## Show HN (مشاريع جديدة)
 
-فشل الجلب: <urlopen error timed out>
+فشل الجلب: The read operation timed out
 
 ## Hugging Face Blog
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)
